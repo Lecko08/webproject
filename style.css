@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #000000;
+}
+
+nav {
+    background: #8B4513;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    transition: background 0.3s;
+    border-radius: 4px;
+    display: block;
+}
+
+nav a:hover {
+    background: #A0522D;
+}
+
+.hero {
+    /* background-image: ; */
+    background-color: #A0522D;
+    text-align: center;
+    padding: 4rem 2rem;
+    border-radius: 8px;
+    margin: 2rem;
+    /* opacity: 0.3; */
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    color: #ffffff;
+}
+
+.content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+    min-height: calc(100vh - 60px);
+}
+
+.content h2 {
+    color: #8B4513;
+    margin: 2rem 0 1rem;
+    font-size: 2rem;
+}
+
+.content p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.card {
+    background: #FFF8DC;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 2px solid #D2691E;
+}
+
+.card h3 {
+    color: #8B4513;
+    margin-bottom: 1rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #8B4513;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #D2691E;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.btn {
+    background: #8B4513;
+    color: white;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #A0522D;
+}
+
+.achievement-item {
+    background: white;
+    padding: 1.5rem;
+    border-left: 4px solid #8B4513;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.achievement-item h4 {
+    color: #8B4513;
+    margin-bottom: 0.5rem;
+}
